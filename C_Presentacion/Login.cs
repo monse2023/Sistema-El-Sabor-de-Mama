@@ -65,5 +65,10 @@ namespace C_Presentacion
         {
             Validaciones.LetrasYNumeros(e);
         }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

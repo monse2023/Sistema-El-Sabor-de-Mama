@@ -358,9 +358,9 @@ namespace C_Presentacion
                 btnEmpleados.Visible = false;
                 btnReporte.Visible = false;
                 AjustarDataGridViews();
-                dataGridEmpleados.CellDoubleClick -= dataGridEmpleados_CellDoubleClick; 
+                dataGridEmpleados.CellDoubleClick -= dataGridEmpleados_CellDoubleClick;
                 dataGridMP.CellDoubleClick -= dataGridMP_CellDoubleClick;
-                dataGridProv.CellDoubleClick -= dataGridProv_CellDoubleClick; 
+                dataGridProv.CellDoubleClick -= dataGridProv_CellDoubleClick;
             }
         }
         private void AjustarDataGridViews()
@@ -1270,6 +1270,11 @@ namespace C_Presentacion
         }
 
         private void lblVentasDiarias_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void chartVentas_Click(object sender, EventArgs e)
         {
 
         }

@@ -361,6 +361,7 @@
             chartVentas.Size = new Size(468, 332);
             chartVentas.TabIndex = 10;
             chartVentas.Text = "chart1";
+            chartVentas.Click += chartVentas_Click;
             // 
             // lblProductoMasVendido
             // 
