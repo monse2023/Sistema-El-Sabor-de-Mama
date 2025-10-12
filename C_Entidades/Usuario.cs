@@ -8,33 +8,19 @@ namespace C_Entidades
 {
     public class Usuario : Persona
     {
-        //Atributos de Usuario
         public int IdUsuario { get; set; }
-        public string Username { get; set; }
-        public string Password { get; set; }
+        public string NombreUsuario { get; set; }
+        public string Contraseña { get; set; } // Se puede guardar hash
         public string Rol { get; set; }
 
+        public Usuario() { }
 
-        // Constructor por defecto
-        public Usuario(){}
-
-        // Constructor con parámetros (Llama al constructor de la clase heredada)
-        public Usuario(int idUsuario, string nombre, string apellido, string rol)
-            : base(idUsuario, nombre, apellido, "", "") // Pasamos id, nombre, apellido y dejamos vacíos teléfono y correo
+        public Usuario(int id, string nombre, string apellido, string telefono, string correo,
+                       string nombreUsuario, string contrasena, string rol)
+            : base(id, nombre, apellido, telefono, correo)
         {
-            IdUsuario = idUsuario;
-            Nombre = nombre;
-            Apellido = apellido;
-            Rol = rol;
-        }
-
-        public Usuario(int id, string nombre, string apellido, string telefono, string correo, string rol)
-        {
-            IdUsuario = id;
-            Nombre = nombre;
-            Apellido = apellido;
-            Telefono = telefono;
-            Correo = correo;
+            NombreUsuario = nombreUsuario;
+            Contraseña = contrasena;
             Rol = rol;
         }
     }

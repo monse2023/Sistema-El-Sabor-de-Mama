@@ -10,9 +10,9 @@ namespace C_Negocios
 {
     public class N_Reportes
     {
-        public static DataTable ObtenerReporteVentas(DateTime desdecompleto, DateTime hastacompleto)
+        public static DataTable ObtenerReporteReservas(DateTime desdecompleto, DateTime hastacompleto)
         {
-            return Reportes.ObtenerReporteVentas(desdecompleto, hastacompleto);
+            return Reportes.ObtenerReporteReservas(desdecompleto, hastacompleto);
         }
     }
 }

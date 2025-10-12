@@ -14,12 +14,8 @@ namespace C_Entidades
         public string Telefono { get; set; }
         public string Correo { get; set; }
 
-        // Constructor por defecto
-        public Persona()
-        {
-        }
+        public Persona() { }
 
-        // Constructor con todos los parámetros
         public Persona(int id, string nombre, string apellido, string telefono, string correo)
         {
             Id = id;
